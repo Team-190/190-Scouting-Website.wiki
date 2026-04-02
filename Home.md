@@ -8,7 +8,7 @@ Developer Wiki
 
 # **1\. Project Overview**
 
-The 190 Scouting Website is a full-stack web application built by FRC Team 190 (Gompei and the Herd) to collect, store, visualize, and analyze scouting data during FRC competitions. It replaces google sheets with a live, networked tool accessible from any device on the pit network.
+The 190 Scouting Website is a full-stack web application built by FRC Team 190 (Gompei and the Herd) to collect, store, visualize, and analyze scouting data during FRC competitions. It replaces google sheets with a live, networked tool accessible from any device.
 
 Key capabilities include:
 
