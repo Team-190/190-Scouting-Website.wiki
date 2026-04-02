@@ -12,7 +12,7 @@ The 190 Scouting Website is a full-stack web application built by FRC Team 190 (
 
 Key capabilities include:
 
-- Aggregating quantitative match data from a Microsoft SQL Server database populated by the team's scouting Android app
+- Aggregating quantitative match data from a Microsoft SQL Server database populated by the team's scouting app
 - Displaying per-team statistics with configurable charts (bar, line, pie, scatter, radar) and colorblind-accessible heat maps
 - Side-by-side match previews for upcoming qualification matches
 - Qualitative scouting entry with a canvas-drawn auto-path tool
